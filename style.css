@@ -1,0 +1,62 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 40px;
+    background-color: blanchedalmond;
+    color: rgb(219, 218, 218);
+}
+
+.container{
+    max-width: 800px;
+    margin: auto;
+    background: rgba(168, 28, 23, 0.678);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.Conhecimento {
+    border-top: 1px solid black;
+    display: block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+.Formacao {
+    border-top: 1px solid black;
+    display: block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+.Comunicacao {
+    border-top: 1px solid black;
+    display: block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+.Cursos {
+    border-top: 1px solid black;
+    display: block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+.Referencias {
+    border-top: 1px solid black;
+    display: block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+.Foto {
+    border-radius: 50%;
+    border: 3px solid #333;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.header{
+    text-align: center;
+    margin-bottom: 20px;
+}
